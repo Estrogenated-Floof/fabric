@@ -60,7 +60,7 @@
                     pygobject-stubs
                     loguru
                     psutil
-                    python-fabric
+                    fabric
                   ]
               ))
             ];
