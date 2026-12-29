@@ -11,7 +11,7 @@
   gnome-bluetooth,
 }:
 python312Packages.buildPythonPackage {
-  pname = "python-fabric";
+  pname = "fabric";
   version = "0.0.2";
   pyproject = true;
 
