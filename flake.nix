@@ -21,7 +21,7 @@
             prev.pythonPackagesExtensions
             ++ [
               (python-final: python-prev: {
-                python-fabric = prev.callPackage ./default.nix {};
+                fabric = prev.callPackage ./default.nix {};
               })
             ];
         };
@@ -31,7 +31,7 @@
         overlays.default = overlay;
         formatter = pkgs.nixfmt-rfc-style;
         packages = {
-          default = pkgs.python3Packages.python-fabric;
+          default = pkgs.python3Packages.fabric;
           run-widget = pkgs.callPackage ./run-widget.nix {};
         };
 
